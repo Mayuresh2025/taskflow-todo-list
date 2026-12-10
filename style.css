@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f0ff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+header h1 {
+    color: #6c4ce3;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #888;
+    font-size: 14px;
+}
+
+#task-form {
+    display: flex;
+    gap: 10px;
+}
+
+#task-input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+#task-input:focus {
+    border-color: #7955e8;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+#task-form button {
+    background: #7955e8;
+    color: white;
+    padding: 0 18px;
+}
+
+#task-form button:hover {
+    background: #6240c8;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0 15px;
+}
+
+.filter {
+    background: #f3f0ff;
+    color: #666;
+    padding: 9px 15px;
+}
+
+.filter.active {
+    background: #7955e8;
+    color: white;
+}
+
+#task-list {
+    list-style: none;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 5px;
+    border-bottom: 1px solid #eee;
+}
+
+.task span {
+    flex: 1;
+    color: #333;
+    overflow-wrap: anywhere;
+}
+
+.task.completed span {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+.task input {
+    accent-color: #7955e8;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+.delete-btn {
+    background: #ffecec;
+    color: #e05252;
+    padding: 8px 11px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 22px;
+    color: #888;
+    font-size: 12px;
+}
+
+#clear-completed {
+    background: transparent;
+    color: #7955e8;
+}
+
+@media (max-width: 420px) {
+    .container {
+        padding: 20px;
+    }
+
+    .filters {
+        gap: 5px;
+    }
+
+    .filter {
+        padding: 9px;
+        font-size: 12px;
+    }
+}
